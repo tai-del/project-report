@@ -1,16 +1,17 @@
 {
-  "name": "פיקוח בנייה – תמ\"א 38",
-  "short_name": "פיקוח בנייה",
-  "description": "טופס ביקור שבועי לפיקוח בנייה",
+  "name": "פיקוח דיירים – אשחר",
+  "short_name": "פיקוח דיירים",
+  "description": "דוחות פיקוח מטעם הדיירים",
+  "id": "./index.html",
   "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
-  "orientation": "portrait",
-  "theme_color": "#1F4E79",
-  "background_color": "#ECF3FA",
+  "theme_color": "#ffffff",
+  "background_color": "#ffffff",
   "lang": "he",
   "dir": "rtl",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
   ]
 }
